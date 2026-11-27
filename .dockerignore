@@ -2,3 +2,7 @@
 .gradle
 .idea
 build
+target
+project/target
+project/project
+.bsp

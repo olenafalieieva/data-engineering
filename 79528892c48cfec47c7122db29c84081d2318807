@@ -1,0 +1,139 @@
+src/main/scala/org/replog/http/HttpSupport.scala
+  s_a05811ac98cd38::t_fe99b4f3bd39ff 1-48
+src/main/scala/org/replog/store/MessagesStore.scala
+  s_a05811ac98cd38::t_bc32bca2a46f88 1-12
+.gitignore
+  s_a05811ac98cd38::t_282b0058169d6a 1-6
+  s_a05811ac98cd38::t_44f9dbf58e8419 8-11,17
+  h_aa63ad89b614d5 14-15
+  s_a05811ac98cd38::t_0f31fef2485887 7
+  h_aa63ad89b614d5 16,19
+project/build.properties
+  s_a05811ac98cd38::t_756c44adc94948 1
+build.sbt
+  s_a05811ac98cd38::t_f4a52a0c097b84 11
+  s_a05811ac98cd38::t_cfc4f85bbd3477 12
+  s_a05811ac98cd38::t_756c44adc94948 1-10,13-22
+Dockerfile
+  s_a05811ac98cd38::t_71b3d1b9f0ebeb 1-7,10,12
+src/main/scala/org/replog/store/MessagesStoreInMemory.scala
+  s_a05811ac98cd38::t_65467f1bd4823e 1,3,5-6,8-11,13-20,22,24
+src/main/scala/org/replog/node/ReplicaState.scala
+  s_b56add07d15d2c::t_8cc89b761f3b42 16-17,23-35,40
+  s_a05811ac98cd38::t_eabf1bf3192589 1-15,18-22,36-39,41-61
+src/main/scala/org/replog/network/QueueNetworkStub.scala
+  s_a05811ac98cd38::t_4428e1ae24699d 1-4,7-17,20,27-40,52-65,70-73,84,86-113
+  s_b56add07d15d2c::t_271e6a9b8060a0 5-6,18-19,21-26,41-51,66-69,74-83,85
+src/main/scala/org/replog/node/MasterNode.scala
+  s_b56add07d15d2c::t_11cecd7d6863f9 157-158,160,166
+  s_a05811ac98cd38::t_cc5373372f20b4 1-33,38-43,45-66,68-84,86,89-101,107-113,115-117,119-156,159,161-163,167
+  s_b56add07d15d2c::t_47980205fd62f4 102-106,114,118
+  s_a05811ac98cd38::t_6975498bb87c35 34-37,44
+  s_a05811ac98cd38::t_4f05fe21294d27 67
+  h_aa63ad89b614d5 85,88
+  s_a05811ac98cd38::t_88e5aa59a42b26 164-165
+  s_a05811ac98cd38::t_d295412d2000f0 87
+src/main/scala/org/replog/MasterApplication.scala
+  s_a05811ac98cd38::t_dc967f794db983 69,71,76
+  s_a05811ac98cd38::t_4d04a2aa5f2450 1-10,12-33,37-56,58-62,64-68,70,72-75,77-111,113-115,117-131
+  h_aa63ad89b614d5 112,116
+  s_a05811ac98cd38::t_9cefec4e8a8ff9 57
+  s_a05811ac98cd38::t_1a076e9cade25e 11
+  s_a05811ac98cd38::t_33443114f09dcc 34-36
+  s_a05811ac98cd38::t_b3ed1bdfb8dd84 63
+README.md
+  s_a05811ac98cd38::t_a1754d0ec1cc69 210,218-222,232,237,239,241-243,246-251
+  s_a05811ac98cd38::t_eaa4d0c2bffd6b 172-179,181-184
+  s_a05811ac98cd38::t_f082e88adf38dd 180,185,207-209,213,231,235-236
+  s_a05811ac98cd38::t_c7b456effaf11c 188,198,201,203,205,211-212,214,216,224,226,228,230,253-263,265
+  s_a05811ac98cd38::t_47f645527da2d1 11,13
+  s_a05811ac98cd38::t_0e86ffa7e26c5e 153-171
+  s_a05811ac98cd38::t_61fabc87ed335f 118
+  s_a05811ac98cd38::t_8c840063703e0a 5-6
+  s_a05811ac98cd38::t_fef3510802e5a0 264
+  s_a05811ac98cd38::t_895002b861acc2 267
+  s_a05811ac98cd38::t_b6e6efae61489a 252
+  s_a05811ac98cd38::t_28260449771cb5 266
+src/main/scala/org/replog/node/ReplicationConfig.scala
+  s_a05811ac98cd38::t_7570d6e8a7b512 1-2,4-5,7,9,12
+  h_aa63ad89b614d5 8
+  s_b56add07d15d2c::t_b7bcf05597005f 3
+  s_a05811ac98cd38::t_9facde8f7c1b9c 6,10-11
+src/main/scala/org/replog/http/MasterHttpServer.scala
+  s_a05811ac98cd38::t_77cf143691b0d7 31
+  s_a05811ac98cd38::t_7fcd67c1d83f9a 4
+  s_a05811ac98cd38::t_6281f40f9f4aec 1-3,5-30,32-53
+src/main/scala/org/replog/SecondaryApplication.scala
+  s_a05811ac98cd38::t_e82ac65ac711c0 1-72
+src/main/scala/org/replog/node/SecondaryNode.scala
+  s_a05811ac98cd38::t_d5e1e7285edef0 1-22,25-26,28-29,31-73
+  s_a05811ac98cd38::t_94b00d392aa542 23-24,27,30
+src/test/scala/org/replog/MasterSecondaryTest.scala
+  s_a05811ac98cd38::t_bb422512f43143 171
+  h_aa63ad89b614d5 190,343
+  s_a05811ac98cd38::t_f8c5a8d4246643 172-173,181-182
+  s_a05811ac98cd38::t_776d28344baed5 115
+  s_a05811ac98cd38::t_86e1c45b138861 43-44
+  s_a05811ac98cd38::t_9dcd3b00cba8eb 3
+  s_a05811ac98cd38::t_4e3fa43d5b8277 13-14
+  s_a05811ac98cd38::t_f3f85b0be8a72c 1-2,4-12,15-42,45-57,59-114,116-170,174-179,183-189,191-229,233-277,279-302,360
+  s_a05811ac98cd38::t_2c22a968f4a22c 230
+  s_a05811ac98cd38::t_3d3de9515b8b4f 180
+  s_a05811ac98cd38::t_109b09f15e734c 278
+  s_a05811ac98cd38::t_42261ca774466d 231-232
+  s_b56add07d15d2c::t_485e20955e7bc9 303-342,344-359
+  s_a05811ac98cd38::t_4dae567e04c1ec 58
+src/main/scala/org/replog/node/HealthStatus.scala
+  s_a05811ac98cd38::t_a145f3625d5bb1 1-10
+src/main/scala/org/replog/network/NetworkClient.scala
+  s_a05811ac98cd38::t_bf60cae91d607f 1-15
+src/main/scala/org/replog/dto/AppendResponse.scala
+  s_a05811ac98cd38::t_868b4782d1f99a 11-18
+  s_a05811ac98cd38::t_9fd383dfc413a0 1-10,19
+src/main/scala/org/replog/http/SecondaryHttpServer.scala
+  s_a05811ac98cd38::t_0c010bedc7be61 1-22,27-44
+  s_a05811ac98cd38::t_4902bc7b2cd275 23-26
+.dockerignore
+  s_a05811ac98cd38::t_71b3d1b9f0ebeb 5-8
+project/plugins.sbt
+  s_a05811ac98cd38::t_756c44adc94948 1
+src/main/scala/org/replog/network/HttpNetworkClient.scala
+  s_a05811ac98cd38::t_093d5bf5fbf872 1-11,14-23,25-55
+  s_a05811ac98cd38::t_23bda7d5b5324b 24
+  s_a05811ac98cd38::t_ed053621db5309 12-13
+src/main/scala/org/replog/dto/Message.scala
+  s_a05811ac98cd38::t_cb71722bd14c71 1-10
+build/classes/java/test/logging.properties
+  h_aa63ad89b614d5 1-6
+out/test/resources/logging.properties
+  h_aa63ad89b614d5 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "79528892c48cfec47c7122db29c84081d2318807",
+  "prompts": {},
+  "humans": {
+    "h_aa63ad89b614d5": {
+      "author": "Olena Falieieva <olena.falieieva@peoplefinders.com>"
+    }
+  },
+  "sessions": {
+    "s_a05811ac98cd38": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5a523867-806e-4229-bca9-3954d09bd69a",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Olena Falieieva <olena.falieieva@peoplefinders.com>"
+    },
+    "s_b56add07d15d2c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87800b27-dfb7-42dd-af00-2c60742c656e",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Olena Falieieva <olena.falieieva@peoplefinders.com>"
+    }
+  }
+}

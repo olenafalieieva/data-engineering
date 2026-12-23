@@ -1,0 +1,30 @@
+DevOpsHW/HW_2/HW2Part4/sample-app-multistage/.dockerignore
+  s_a6de695862e65c::t_f22ba63434d5f2 1-2
+DevOpsHW/HW_2/HW2Part4/sample-app-multistage/Dockerfile
+  s_a6de695862e65c::t_ee484a288f1e9a 1-13
+DevOpsHW/HW_2/HW2Part4/sample-app-multistage/GraphAnalysis.py
+  s_a6de695862e65c::t_581c0532dc65b9 1-407
+DevOpsHW/HW_2/HW2Part4/sample-app-multistage/obj_dependency_data.csv
+  s_a6de695862e65c::t_68adb592f9e3c1 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0436cd8d12850b7241c02896a33348acc527cda5",
+  "prompts": {},
+  "humans": {
+    "h_6b5daad8a3deb3": {
+      "author": "olenafalieieiva <elena.faleeva@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_a6de695862e65c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0fe54a02-131a-495b-a36c-fe18ec8ef500",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "olenafalieieiva <elena.faleeva@gmail.com>"
+    }
+  }
+}
